@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "FlatPark Install Button",
+  "version": "1.0.0",
+  "description": "Makes FlatPark's Install button open the app in your default software manager, and moves \"Copy install command\" into the menu next to it.",
+  "icons": {
+    "16": "icon16.png",
+    "32": "icon32.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://flatpark.org/*",
+        "https://www.flatpark.org/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "flatpark-install-button@erenseymen.github.io",
+      "strict_min_version": "109.0"
+    }
+  }
+}
