@@ -25,7 +25,7 @@ with that application.
 ## Install
 
 - **Firefox:** [addons.mozilla.org](https://addons.mozilla.org/firefox/addon/flatpark-install-button/) *(pending review)*
-- **Chrome / Brave / Edge:** Chrome Web Store *(pending review)*
+- **Chrome / Brave / Edge:** [Chrome Web Store](https://chromewebstore.google.com/detail/flatpark-install-button/bkchogpeedgcnpegbadlakjehmkcdapg)
 
 ### Install from source
 
